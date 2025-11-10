@@ -1,0 +1,192 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "81a87397bd8a17c56e2a344696189ecb"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/myr",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/myr/index.html",
+        "type": "file",
+        "md5": "d25809464f2338b5820ba79ab5549287"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "1c852652bc122038fcc2e39a53af5afd"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "5a74a86b5808918047ee0c8c51eb307b"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "28e4930a879b3d37470fc447c7500f96"
+    },
+    {
+        "path": "learning-quran-a-complete-guide-to-building-a-strong-foundation-in-quranic-knowledge",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learning-quran-a-complete-guide-to-building-a-strong-foundation-in-quranic-knowledge/index.html",
+        "type": "file",
+        "md5": "c43ef7fcbd17971892dd117119e60a11"
+    },
+    {
+        "path": "learning-quran-a-lifelong-journey-toward-spiritual-knowledge-and-correct-recitation",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learning-quran-a-lifelong-journey-toward-spiritual-knowledge-and-correct-recitation/index.html",
+        "type": "file",
+        "md5": "5c6b7187aa8e2b06186424aed4269886"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/download-18.jfif",
+        "type": "file",
+        "md5": "17cbdab567edef1ae2a8ef7b10d63e29"
+    },
+    {
+        "path": "online-quran-reading-a-modern-approach-to-connecting-with-the-quran",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-reading-a-modern-approach-to-connecting-with-the-quran/index.html",
+        "type": "file",
+        "md5": "9ef8272c754786d695c083cc7816f8d4"
+    },
+    {
+        "path": "online-quran-reading-a-modern-way-to-connect-with-the-book-of-allah",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-reading-a-modern-way-to-connect-with-the-book-of-allah/index.html",
+        "type": "file",
+        "md5": "5e56d09b1736fe098237e9fbbf68f135"
+    },
+    {
+        "path": "online-quran-reading-your-gateway-to-mastering-quran-recitation-from-anywhere",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-reading-your-gateway-to-mastering-quran-recitation-from-anywhere/index.html",
+        "type": "file",
+        "md5": "1378245231b5e4b881bb56d21e33d3b0"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "ac986ca021590d2b171ce9046240c6c3"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "4b99531f739ef2541431c058ecdbfce7"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "8749494c0de927f1a898c6d54db2b86d"
+    }
+]
